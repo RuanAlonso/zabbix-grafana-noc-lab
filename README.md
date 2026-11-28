@@ -37,10 +37,13 @@ Laboratório de NOC que roda em Docker: o Zabbix monitora um servidor, detecta a
 
 Parei o contêiner com `docker stop grafana` e acompanhei o ciclo completo em Monitoring, Problems.
 
-| Etapa | Evidência |
-| --- | --- |
-| Alerta disparado (PROBLEM) às 06:02:04 PM | `docs/problema.png` |
-| Recuperado (RESOLVED) às 06:03:01 PM, 57 s depois | `docs/resolvido.png` |
+Alerta disparado (PROBLEM) às 06:02:04 PM:
+
+![Alerta disparado](docs/problema.png)
+
+Recuperado (RESOLVED) às 06:03:01 PM, 57 s depois:
+
+![Alerta resolvido](docs/resolvido.png)
 
 Depois rodei `docker start grafana` e o Zabbix fechou o problema sozinho.
 
